@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dimsum & Nasi Bakar Bu Asih</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --warm-rice: #FFF8E7; 
+            --olive: #556B2F; 
+            --spicy: #B22222; 
+            --white: #ffffff; 
+            --tan: #D2B48C;
+        }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--warm-rice); color: #444; margin: 0; line-height: 1.6; }
+        header { background: var(--white); text-align: center; padding: 50px 20px; border-bottom: 5px solid var(--olive); }
+        header h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin: 0; color: var(--spicy); }
+        
+        .container { max-width: 1200px; margin: 30px auto; padding: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        
+        .card { background: var(--white); border-radius: 25px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: 0.3s; display: flex; flex-direction: column; border: 1px solid var(--tan); }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 250px; object-fit: cover; background: #f9f9f9; }
+        
+        .content { padding: 25px; text-align: center; flex-grow: 1; display: flex; flex-direction: column; }
+        h3 { font-family: 'Playfair Display', serif; margin: 15px 0 10px; font-size: 1.6rem; color: var(--olive); }
+        .price-tag { color: var(--spicy); font-weight: 600; display: block; margin-bottom: 15px; font-size: 1.1rem; }
+        
+        .menu-list { text-align: left; margin: 10px 0 20px; font-size: 0.9rem; border-top: 1px solid var(--tan); padding-top: 10px; }
+        .menu-item { display: flex; justify-content: space-between; padding: 5px 0; border-bottom: 1px dashed #eee; }
+
+        .btn { background: var(--spicy); color: white; padding: 12px 25px; text-decoration: none; border-radius: 15px; font-weight: bold; margin-top: auto; transition: 0.3s; border: none; cursor: pointer; }
+        .btn:hover { background: #8B0000; }
+
+        footer { background: #5D4037; color: #FADADD; text-align: center; padding: 50px 20px; margin-top: 60px; }
+        .footer-link { color: #FADADD; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dimsum & Nasi Bakar Bu Asih</h1>
+    <p style="font-size: 1.2rem; color: var(--olive);">Homemade & Fresh Everyday</p>
+</header>
+
+<div class="container">
+    <div class="grid">
+        
+        <div class="card">
+            <img src="dimsum kukus.jpeg.jpeg" alt="Dimsum Kukus">
+            <div class="content">
+                <h3>Dimsum Kukus</h3>
+                <span class="price-tag">Mulai Rp 5.000</span>
+                <a href="https://wa.me/6285713715472" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="dimsum mentai.jpeg.jpeg" alt="Dimsum Mentai">
+            <div class="content">
+                <h3>Dimsum Mentai</h3>
+                <span class="price-tag">Mulai Rp 7.000</span>
+                <a href="https://wa.me/6285713715472" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="nasi bakar ayam suwir.jpeg.jpeg" alt="Nasi Bakar Ayam">
+            <div class="content">
+                <h3>Nasi Bakar Ayam</h3>
+                <span class="price-tag">Rp 10.000</span>
+                <a href="https://wa.me/6285713715472" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="nasi bakar jamur suwir.jpeg.jpeg" alt="Nasi Bakar Jamur">
+            <div class="content">
+                <h3>Nasi Bakar Jamur</h3>
+                <span class="price-tag">Rp 10.000</span>
+                <a href="https://wa.me/6285713715472" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="nasi bakar tongkol.jpeg.jpeg" alt="Nasi Bakar Tongkol">
+            <div class="content">
+                <h3>Nasi Bakar Tongkol</h3>
+                <span class="price-tag">Rp 10.000</span>
+                <a href="https://wa.me/6285713715472" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="risol ragout.jpeg.jpeg" alt="Risol Ragout">
+            <div class="content">
+                <h3>Risol Ragout</h3>
+                <span class="price-tag">Rp 3.500</span>
+                <a href="https://wa.me/6285713715472" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="risol mayo.jpeg.jpeg" alt="Risol Mayo">
+            <div class="content">
+                <h3>Risol Mayo</h3>
+                <span class="price-tag">Rp 3.500</span>
+                <a href="https://wa.me/6285713715472" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="pastel sayur.jpeg.jpeg" alt="Pastel Sayur">
+            <div class="content">
+                <h3>Pastel Sayur</h3>
+                <span class="price-tag">Rp 3.000</span>
+                <a href="https://wa.me/6285713715472" class="btn">Pesan Sekarang</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p><strong>Dimsum & Nasi Bakar Bu Asih</strong></p>
+    <p>Krajan, Bergas Kidul, Kec. Bergas, Kab. Semarang</p>
+    <p>Buka: 10.00 - 21.00 WIB | WA: 0857-1371-5472</p>
+</footer>
+
+</body>
+</html>
